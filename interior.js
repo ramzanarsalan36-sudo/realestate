@@ -474,7 +474,7 @@ function start(n,u,night){
  canvas.addEventListener('pointermove',e=>{
  if(!active||drag?.id!==e.pointerId)return;
  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.total+=Math.hypot(dx,dy);
- heading-=dx*(innerWidth<700?.0065:.004);tilt=clamp(tilt-dy*.0038,-1.32,1.32);
+ heading+=dx*(innerWidth<700?.0065:.004);tilt=clamp(tilt+dy*.0038,-1.32,1.32);
  drag.x=e.clientX;drag.y=e.clientY;again=true
  });
  const hit=(x,z)=>Math.abs(x)>6.69||z< -4.62||z>9.58||home.blocks.some(([l,h,a,b])=>x>l&&x<h&&z>a&&z<b);
