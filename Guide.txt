@@ -1,0 +1,13 @@
+AURELIA HEIGHTS   /   Interactive residences
+
+Open Aurelia.html in Chrome or Edge with WebGL 2 enabled. Works offline.
+Choose a level and a residence, then select Enter flat or zoom into the facade.
+Drag on the view to turn. Walk with the thumbstick, WASD or arrow keys.
+Tap clear floor space to walk there. Room names guide the camera through the apartment.
+Take control by dragging or moving the stick. Exit flat returns to the selected residence.
+Switch to evening outside before entry to see the lighting change.
+
+This is a real-time Three.js visualization of two example interiors shared across 15 levels.
+Floor plans, prices, areas, location, views and furnishings are illustrative.
+AI-generated material textures, environment lighting and background scenery.
+

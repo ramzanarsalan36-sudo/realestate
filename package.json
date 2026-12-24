@@ -1,0 +1,19 @@
+{
+  "name": "aurelia15",
+  "version": "1.0.0",
+  "description": "Aurelia Heights interactive residence tour",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node routes.cjs",
+    "test:browser": "node verify.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "three": "^0.180.0"
+  },
+  "private": true
+}
